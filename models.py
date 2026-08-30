@@ -13,7 +13,8 @@ class IncidentDB(Base):
 
     external_incident_id = Column(
         String,
-        nullable=False
+        nullable=False,
+        unique=True
     )
 
     service = Column(
